@@ -39,6 +39,7 @@ rutracker.cc
 rutracker.org
 rutrk.org
 sberkassa.site
+e-id.cards
 studio-api-prod.suno.com
 suno.ai
 suno.com
