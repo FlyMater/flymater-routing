@@ -1,5 +1,5 @@
 {
-  "id": "e6c62a13-4f9e-47e2-b1e0-2ddef76f09d5",
+  "id": "afb34c35-f407-4b89-a12d-743c0d571dd5",
   "issues": [],
   "coverage": [
     {
@@ -587,8 +587,8 @@
       "tag": "PROXY",
       "client": "singbox",
       "policy": "proxy",
-      "count": 57,
-      "includedCount": 57,
+      "count": 58,
+      "includedCount": 58,
       "status": "полностью",
       "reason": ""
     },
@@ -597,8 +597,8 @@
       "tag": "PROXY",
       "client": "ndms",
       "policy": "proxy",
-      "count": 57,
-      "includedCount": 57,
+      "count": 58,
+      "includedCount": 58,
       "status": "полностью",
       "reason": ""
     },
@@ -607,8 +607,8 @@
       "tag": "PROXY",
       "client": "shadowrocket",
       "policy": "proxy",
-      "count": 57,
-      "includedCount": 57,
+      "count": 58,
+      "includedCount": 58,
       "status": "полностью",
       "reason": ""
     },
@@ -617,8 +617,8 @@
       "tag": "PROXY",
       "client": "throne",
       "policy": "proxy",
-      "count": 57,
-      "includedCount": 57,
+      "count": 58,
+      "includedCount": 58,
       "status": "полностью",
       "reason": ""
     },
