@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['source/**', 'scripts/**', '.github/workflows/generate.yml']
   schedule:
-    - cron: '17 3 * * *'
+    - cron: '10 3 */3 * *'
   workflow_dispatch:
 permissions:
   contents: write
