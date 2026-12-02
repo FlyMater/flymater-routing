@@ -35,12 +35,14 @@ ncnodes.com
 nnmclub.to
 nnmstatic.win
 notube.net
+obsidian.md
 osvault.project-athens.com
 parallels.com
 plaud.ai
 posthog.com
 potok.cash
 prodregistryv2.org
+pypi.org
 revenuecat.com
 royallib.com
 rutracker.cc
@@ -1274,6 +1276,7 @@ alibabacloud.com.hk
 alibabacloud.com.my
 alibabacloud.com.sg
 alibabacloud.com.tw
+alibabacloudsso.com
 alibabacorp.com
 alibabadesign.com
 alibabadns.com
@@ -1679,6 +1682,5 @@ zuodao.com
 pycon.org
 pypa.io
 pypi.io
-pypi.org
 python.org
 pythonhosted.org
