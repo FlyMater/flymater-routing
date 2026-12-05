@@ -95,6 +95,7 @@
         "rutracker.org",
         "rutrk.org",
         "sberkassa.site",
+        "searchapi.io",
         "studio-api-prod.suno.com",
         "suno.ai",
         "suno.com",
@@ -191,6 +192,8 @@
       ],
       "domain": [
         "browser-intake-datadoghq.com",
+        "o207216.ingest.sentry.io",
+        "o207216.ingest.us.sentry.io",
         "o33249.ingest.sentry.io",
         "o33249.ingest.us.sentry.io",
         "openai.qualtrics.com",
@@ -214,6 +217,8 @@
         "openai.com",
         "openai.com.cdn.cloudflare.net",
         "openai.org",
+        "openaimerge.com",
+        "searchgpt.com",
         "sora.com",
         "turn.livekit.cloud"
       ]

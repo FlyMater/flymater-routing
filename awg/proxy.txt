@@ -49,6 +49,7 @@ rutracker.cc
 rutracker.org
 rutrk.org
 sberkassa.site
+searchapi.io
 studio-api-prod.suno.com
 suno.ai
 suno.com
@@ -124,6 +125,8 @@ oaiusercontent.com
 openai.com
 openai.com.cdn.cloudflare.net
 openai.org
+openaimerge.com
+searchgpt.com
 sora.com
 turn.livekit.cloud
 ant.dev
