@@ -60,6 +60,7 @@ bitcoinmagazinepro.com
 parallels.com
 pypi.org
 obsidian.md
+searchapi.io
 
 #Telegramm
 109.239.140.0/24
