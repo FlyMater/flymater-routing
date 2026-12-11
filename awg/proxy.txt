@@ -41,6 +41,7 @@ parallels.com
 plaud.ai
 posthog.com
 potok.cash
+potok.fund
 prodregistryv2.org
 pypi.org
 revenuecat.com
