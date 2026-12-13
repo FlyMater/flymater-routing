@@ -158,6 +158,7 @@ aisandbox-pa.googleapis.com
 aistudio.google.com
 antigravity-unleash.goog
 antigravity.google
+antigravity.google.com
 bard.google.com
 deepmind.com
 deepmind.google
