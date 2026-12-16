@@ -164,6 +164,7 @@ deepmind.com
 deepmind.google
 flow.google
 flow.google.com
+g.ai
 geller-pa.googleapis.com
 gemini.google
 gemini.google.com
@@ -382,6 +383,7 @@ googlevideo.com
 wide-youtube.l.google.com
 withyoutube.com
 youtu.be
+youtube-3rd-party.com
 youtube-nocookie.com
 youtube-ui.l.google.com
 youtube.ae
@@ -747,6 +749,7 @@ docs.new
 doubleclick-cn.net
 doubleclick.cn
 doubleclick.com
+doubleclick.ne.jp
 doubleclick.net
 episodic.com
 fastlane.ci
