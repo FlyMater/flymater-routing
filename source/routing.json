@@ -149,6 +149,13 @@
       "catalog": "https://github.com/SagerNet/sing-geosite/tree/rule-set",
       "policy": "proxy",
       "exclude": []
+    },
+    {
+      "tag": "geosite-broadcom",
+      "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-broadcom.srs",
+      "catalog": "https://github.com/SagerNet/sing-geosite/tree/rule-set",
+      "policy": "proxy",
+      "exclude": []
     }
   ]
 }
