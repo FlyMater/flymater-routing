@@ -1,5 +1,5 @@
 {
-  "id": "e8104b4a-e8c8-4e93-a641-aabc70f955dd",
+  "id": "ffb6bc59-ec01-4710-a061-7223c5600610",
   "config": {
     "catalogs": [
       {
@@ -151,6 +151,13 @@
         "catalog": "https://github.com/SagerNet/sing-geosite/tree/rule-set",
         "policy": "proxy",
         "exclude": []
+      },
+      {
+        "tag": "geosite-broadcom",
+        "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-broadcom.srs",
+        "catalog": "https://github.com/SagerNet/sing-geosite/tree/rule-set",
+        "policy": "proxy",
+        "exclude": []
       }
     ]
   },
@@ -162,7 +169,7 @@
   },
   "base": {
     "source/routing.json": "598e73b36ed51b88e951b7403dac5d62f276cc40",
-    "source/proxy.txt": "2cc809d24fe6107305fda84572f2363b3805c7f6",
+    "source/proxy.txt": "4401b8a6a9f9fb2b23887de5ed44e3a2637150cb",
     "source/direct.txt": "8663c3e4097dfec63e74aa2faf56df71eff78619",
     "source/reject.txt": "222b8238d3daf071a0477bbde8196b3f298a3f83",
     "source/local.txt": "2c1cd124ff07e1b7c44df0f89159bd018d74853d"
