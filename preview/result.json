@@ -1,5 +1,5 @@
 {
-  "id": "e8104b4a-e8c8-4e93-a641-aabc70f955dd",
+  "id": "ffb6bc59-ec01-4710-a061-7223c5600610",
   "issues": [],
   "coverage": [
     {
@@ -536,6 +536,32 @@
     },
     {
       "tag": "geosite-python",
+      "client": "throne",
+      "status": "полностью",
+      "skipped": []
+    },
+    {
+      "tag": "geosite-broadcom",
+      "client": "singbox",
+      "status": "полностью",
+      "skipped": []
+    },
+    {
+      "tag": "geosite-broadcom",
+      "client": "ndms",
+      "status": "частично",
+      "skipped": [
+        "domain"
+      ]
+    },
+    {
+      "tag": "geosite-broadcom",
+      "client": "shadowrocket",
+      "status": "полностью",
+      "skipped": []
+    },
+    {
+      "tag": "geosite-broadcom",
       "client": "throne",
       "status": "полностью",
       "skipped": []
