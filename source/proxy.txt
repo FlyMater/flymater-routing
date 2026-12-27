@@ -62,6 +62,7 @@ parallels.com
 pypi.org
 obsidian.md
 searchapi.io
+elementagames.com
 
 #Telegramm
 109.239.140.0/24
