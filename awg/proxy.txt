@@ -83,6 +83,7 @@ merkandi.com
 merstatic.com
 onesignal.com
 quiz.directory
+stel.com
 t.me
 tdesktop.com
 telega.one
@@ -171,6 +172,7 @@ gemini.google.com
 gemini.gstatic.com
 gemma.ai
 generativeai.google
+google.ai
 jules.google
 jules.google.com
 labs.google
@@ -182,6 +184,7 @@ notebooklm.google
 notebooklm.google.com
 opal.google
 opal.google.com
+stitch.google.com
 stitch.withgoogle.com
 achat-followers-instagram.com
 acheter-followers-instagram.com
@@ -340,6 +343,10 @@ grok.x.com
 grokbot.com
 grokipedia.com
 x.ai
+ads-api.tiktok.com
+ads-sg.tiktok.com
+ads.tiktok.com
+analytics-sg.tiktok.com
 analytics.tiktok.com
 bytedapm.com
 muscdn.com
@@ -376,12 +383,10 @@ ads.youtube.com
 ggpht.cn
 ggpht.com
 googlevideo.com
-wide-youtube.l.google.com
 withyoutube.com
 youtu.be
 youtube-3rd-party.com
 youtube-nocookie.com
-youtube-ui.l.google.com
 youtube.ae
 youtube.al
 youtube.am
@@ -405,11 +410,16 @@ youtube.co.hu
 youtube.co.id
 youtube.co.il
 youtube.co.in
+youtube.co.it
 youtube.co.jp
 youtube.co.ke
 youtube.co.kr
 youtube.co.ma
+youtube.co.me
+youtube.co.ni
+youtube.co.nl
 youtube.co.nz
+youtube.co.rs
 youtube.co.th
 youtube.co.tz
 youtube.co.ug
@@ -427,6 +437,7 @@ youtube.com.bo
 youtube.com.br
 youtube.com.by
 youtube.com.co
+youtube.com.cy
 youtube.com.do
 youtube.com.ec
 youtube.com.ee
@@ -440,6 +451,7 @@ youtube.com.hn
 youtube.com.hr
 youtube.com.jm
 youtube.com.jo
+youtube.com.kh
 youtube.com.kw
 youtube.com.lb
 youtube.com.lv
@@ -472,17 +484,19 @@ youtube.cr
 youtube.cz
 youtube.de
 youtube.dk
+youtube.ec
 youtube.ee
 youtube.es
 youtube.fi
 youtube.fr
 youtube.ge
-youtube.googleapis.com
 youtube.gr
 youtube.gt
 youtube.hk
+youtube.hn
 youtube.hr
 youtube.hu
+youtube.id
 youtube.ie
 youtube.in
 youtube.iq
@@ -493,6 +507,7 @@ youtube.jp
 youtube.kr
 youtube.kz
 youtube.la
+youtube.li
 youtube.lk
 youtube.lt
 youtube.lu
@@ -534,8 +549,8 @@ youtube.ua
 youtube.ug
 youtube.uy
 youtube.vn
+youtubebrandcast.com
 youtubeeducation.com
-youtubeembeddedplayer.googleapis.com
 youtubefanfest.com
 youtubegaming.com
 youtubego.co.id
@@ -544,9 +559,10 @@ youtubego.com
 youtubego.com.br
 youtubego.id
 youtubego.in
-youtubei.googleapis.com
 youtubekids.com
 youtubemobilesupport.com
+youtubemusic.com
+youtubetv.com
 yt.be
 ytimg.com
 zoom.com
@@ -583,6 +599,7 @@ adgoogle.net
 admeld.com
 admob-cn.com
 admob.com
+adsbygoogle.com
 adsense.com
 adsensecustomsearchads.com
 adsenseformobileapps.com
@@ -1030,6 +1047,7 @@ googleearth.com
 googlefiber.com
 googlefiber.net
 googlefinland.com
+googlegroups.com
 googlemail.com
 googlemaps.com
 googleoptimize-cn.com
@@ -1397,6 +1415,7 @@ cdngslb.com
 cheng.xin
 cloudeagle.cn
 cn-beijing.aliyuncs.com
+cn-beijing.maas.aliyuncs.com
 cn-chengdu.aliyuncs.com
 cn-guangzhou.aliyuncs.com
 cn-hangzhou.aliyuncs.com
@@ -1408,6 +1427,7 @@ cnzz.com
 cueme.cn
 damai.cn
 danniao.com
+dashscope.aliyuncs.com
 dayu.com
 ddurl.to
 dfkhgj.com
@@ -1428,6 +1448,7 @@ dratio.com
 dualstack-logs.amap.com
 duanqu.com
 e.stat.ykimg.com
+effirst.com
 ele.me
 ele.to
 eleme.cn
